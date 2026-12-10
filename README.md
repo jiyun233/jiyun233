@@ -4,7 +4,7 @@
 
 # jiyun233's GitHub o(〃'▽'〃)o
 
-**😉 这里是极云的主页！**
+**这里是极云的主页！**
 
 <p>
   <a href="https://space.bilibili.com/245830927">
@@ -32,15 +32,42 @@
 
 ---
 
-### 📞 Contact
-- 📧 **E-Mail:** [`superstupid233@163.com`](mailto:superstupid233@163.com)
-- 🐧 **QQ:** [`3312268214`](tencent://message/?uin=3312268214&Site=&Menu=yes)
-- 💬 **微信:** `HQCrystal114514`
-- 🌐 **Homepage:** [`moeneko.cc`](https://www.moeneko.cc)
+### Contact
+- **E-Mail:** [`superstupid233@163.com`](mailto:superstupid233@163.com)
+- **QQ:** [`3312268214`](tencent://message/?uin=3312268214&Site=&Menu=yes)
+- **Homepage:** [`moeneko.cc`](https://www.moeneko.cc)
 
 ---
 
-### 📊 Stats
+### Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Languages-1D88F7?style=flat-square" alt="Languages"/>
+  <br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=kotlin,java,go,ts,python,cpp&theme=dark" alt="Languages"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/IDEs-1D88F7?style=flat-square" alt="IDEs"/>
+  <br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=idea,vscode,sublime,webstorm,goland,clion&theme=dark" alt="IDEs"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Tools-1D88F7?style=flat-square" alt="Tools"/>
+  <br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,postgres,mongodb,redis&theme=dark" alt="Tools"/>
+  </a>
+</p>
+
+---
+
+### Stats
 <p align="center">
   <a href="#">
     <img src="https://stats.programcx.cn/api?username=jiyun233&show_icons=true&theme=dark" alt="GitHub Stats" />
